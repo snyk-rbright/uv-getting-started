@@ -14,7 +14,7 @@ dependencies = [
     "polars>=1.31.0",
     "granian>=2",
     "sse-starlette>=3",
-    "starlette>=1",
+    "starlette=1",
 ]
 
 [project.scripts]
